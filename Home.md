@@ -1,8 +1,9 @@
 Welcome to the Minesweeper wiki!
 
-The number of mines can be amended with `script.js` NUM_BOMBS variable on Line 13.
+The number of mines can be amended with `script.js` `NUM_BOMBS` variable on Line 13.
 
 Default Game Start:
+
 <img width="686" alt="image" src="https://github.com/alexanderluk1/Minesweeper/assets/88308276/d70b07df-a31a-47f3-ba4d-928e34850a10">
 
 Functions Supported:
