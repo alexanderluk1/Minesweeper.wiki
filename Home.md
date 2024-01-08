@@ -12,6 +12,6 @@ The number of mines can be amended with `script.js` `NUM_BOMBS` variable on Line
 2. Tiles reflect the number of mines surrounding the tile clicked.
 <img width="686" alt="image" src="https://github.com/alexanderluk1/Minesweeper/assets/88308276/46d744c4-d084-47ed-bc64-5adce51c7283">
 
-3. Games reflects win when all safe tiles are opened.
+# Game Ends (Win).
 <img width="708" alt="image" src="https://github.com/alexanderluk1/Minesweeper/assets/88308276/50d7f95e-85fa-45bc-8c39-2b702d481e0e">
 
